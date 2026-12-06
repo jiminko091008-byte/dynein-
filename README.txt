@@ -1,0 +1,2 @@
+DYNEIN v0.1 prototype
+Serve this folder over HTTPS (e.g. GitHub Pages), or locally with python -m http.server 8000 and open http://localhost:8000. On iOS Safari use Share > Add to Home Screen. Data is local to the browser; export backups. This prototype does not implement direct PDF region selection, PPT conversion, background alarms, multi-device sync, weekly/monthly aggregate statistics, or all editing options. PDF embedded viewing varies by browser. No clinical sleep measurement. Test on target devices before relying on notifications.
